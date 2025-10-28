@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;jdbc_project&apos; to &apos;jdbc_demo_project&apos;" description="Rename resource &apos;jdbc_project&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/jdbc_project" name="jdbc_demo_project" stamp="1709136071468" updateReferences="true"/>
+</session>

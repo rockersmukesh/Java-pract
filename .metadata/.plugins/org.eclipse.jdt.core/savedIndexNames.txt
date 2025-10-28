@@ -1,0 +1,8 @@
+INDEX VERSION 1.134+C:\Users\win11\Documents\SPRK\Program\Java\.metadata\.plugins\org.eclipse.jdt.core
+2095565482.index
+330373742.index
+1865797976.index
+909658854.index
+1205220925.index
+3145504058.index
+3829804526.index

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;InvertRotateHalfPyramid.java&apos; to &apos;Practical_Question/src/pattern&apos;&#x0D;&#x0A;- Original project: &apos;Practical_Question&apos;&#x0D;&#x0A;- Destination element: &apos;Practical_Question/src/pattern&apos;&#x0D;&#x0A;- Original element: &apos;normal.InvertRotateHalfPyramid.java&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move compilation unit" destination="/src&lt;pattern" element1="/src&lt;normal{InvertRotateHalfPyramid.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" patterns="*" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1760958493857" units="1" version="1.0"/>
+</session>

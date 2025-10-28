@@ -1,0 +1,23 @@
+package Multilevel;
+
+public class PartTimeEmployee extends Employee {
+	int workinghour;
+	double hourlypay;
+	
+	public PartTimeEmployee() {
+		System.out.println("I am a default constructor of Part time Employee class");
+	}
+
+	public PartTimeEmployee(String name, int age, String gender, int empId) {
+		super(name, age, gender, empId, 0.0);
+		System.out.println("I am a Parameterized constructor of Part Time Employee class");
+	}
+	
+	void CalculateSalary(int workinghour,double hourlypay) {
+		System.out.println("Calculate salary from part time employee");
+		this.workinghour=workinghour;
+		this.hourlypay=hourlypay;
+		int salary=workinghour*hour+lypay;
+	}
+	
+}
